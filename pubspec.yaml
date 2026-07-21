@@ -1,0 +1,65 @@
+name: spazasure
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_dotenv: ^5.2.1
+  flutter_launcher_icons: ^0.14.4
+  fpdart: ^1.1.1
+  geolocator: ^14.0.2
+  google_mlkit_text_recognition: ^0.15.1
+  google_sign_in: ^6.2.2
+  hooks_riverpod: ^2.6.1
+  image_picker: ^1.1.2
+  mapbox_autocomplete_place_search:
+    git:
+      url: https://github.com/dlangamandla/mapbox_autocomplete_place_search.git
+  mapbox_maps_flutter: ^2.9.1
+  mobile_scanner: ^7.0.1
+  http: ^1.1.0
+  shared_preferences: ^2.3.0
+  routemaster: ^1.0.1
+  sqflite: ^2.4.2
+  supabase_flutter: ^2.9.1
+  timeago: ^3.7.0
+  uuid: ^4.5.1
+
+
+flutter_launcher_icons:
+    android: true
+    ios: true
+    image_path: "assets/icon/icon.png"
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/icon/icon.png
+  android: true
+  ios: true
+  android_12:
+    image: assets/icon/icon.png
+    color: "#ffffff"
+
+dev_dependencies:
+  flutter_native_splash: ^2.4.5
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+     - .env
+     -  assets/green.png
+     -  assets/icon/icon.png
+     -  assets/icon/
+     
+     
